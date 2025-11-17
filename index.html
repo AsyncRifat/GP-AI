@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GP AI Chat Ad</title>
+
+  <!-- Google Font (Bangla) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Toggle Button -->
+  <button id="chatToggleBtn" class="chat-toggle-btn">
+    💬 GP AI
+  </button>
+
+  <!-- Chat Widget -->
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-container">
+      <div class="logo"
+        style="display: flex; justify-content: space-between; background-color: rgb(0,174,239); border-bottom: 1px solid rgb(227, 220, 220); padding: 10px 10px;">
+        <p style="margin: 0; padding: 0; font-weight: 800; color: white; font-size: 24px;">GP AI</p>
+        <p style="margin: 0; padding: 0; font-weight: 800; color: white; font-size: 20px;">5G</p>
+      </div>
+
+      <div class="chat-box" id="chatBox">
+        <!-- প্রথম মেসেজ JS থেকে আসবে -->
+      </div>
+
+      <div class="input-area">
+        <input type="text" id="userInput" placeholder="এখানে লিখুন ...">
+        <button id="sendBtn">পাঠান</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
